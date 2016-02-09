@@ -18,7 +18,7 @@ The website [burze.dzis.net](https://burze.dzis.net/?page=home) is created for u
     {
 
         $burzeDzisNet = new BurzeDzisNet(
-            new Endpoint('4d36bcb5c4f892dbc042f3e1b0972d4ce686b479')
+            new Endpoint(API_KEY)
         );
 
         $point = $burzeDzisNet->locate('Wien');
@@ -33,6 +33,7 @@ The website [burze.dzis.net](https://burze.dzis.net/?page=home) is created for u
         $precipitation = $wheaterAlert->getAlert('precipitation');
 
     }
+
 
 ```
 
