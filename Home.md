@@ -8,3 +8,23 @@ The website [burze.dzis.net](https://burze.dzis.net/?page=home) is created for u
 | [Packagist.org](https://packagist.org/packages/krzysiekpiasecki/burzedzisnet)
 | [Travis-ci.org](https://travis-ci.org/krzysiekpiasecki/BurzeDzisNet)
 | [Scrutinizer-ci.com](https://scrutinizer-ci.com/g/krzysiekpiasecki/BurzeDzisNet)
+
+
+# Use case
+```php
+
+    namespace Component\Remote\BurzeDzisNet
+    {
+
+        $burzeDzisNet = new BurzeDzisNet(
+            new Endpoint(API_KEY)
+        );
+
+        $vienna = $burzeDzisNet->locate('Wien');
+        $storm = $burzeDzisNet->getStorm($vienna, 100);
+        $alert = $burzeDzisNet->getWeatherAlert($vienna);
+
+     }
+
+
+```
