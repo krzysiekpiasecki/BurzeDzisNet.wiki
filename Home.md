@@ -39,6 +39,7 @@ The website [burze.dzis.net](https://burze.dzis.net/?page=home) is created for u
 # Local entities
 
 ### Point
+Represents the coordinates for the specified locality. According to the list of village on the site.
 
 [PointInterface](https://github.com/krzysiekpiasecki/BurzeDzisNet/blob/master/src/Component/Remote/BurzeDzisNet/PointInterface.php)
 
