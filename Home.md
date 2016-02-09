@@ -51,9 +51,13 @@ Represents the result of checking if a given point with a specified radius of mo
 [StormInterface](https://github.com/krzysiekpiasecki/BurzeDzisNet/blob/master/src/Component/Remote/BurzeDzisNet/StormInterface.php)
 
 ### WheaterAlert
+
+Represents the result of checking if a given point, issued weather warnings. __Only the Polish area__. 
+
 [WheaterAlertInterface]
 (https://github.com/krzysiekpiasecki/BurzeDzisNet/blob/master/src/Component/Remote/BurzeDzisNet/WeatherAlertInterface.php)
 
 ### Alert
+Represents the single wheather alert
 
 [AlertInterface](https://github.com/krzysiekpiasecki/BurzeDzisNet/blob/master/src/Component/Remote/BurzeDzisNet/AlertInterface.php)
