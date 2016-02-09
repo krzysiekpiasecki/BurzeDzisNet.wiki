@@ -37,6 +37,11 @@ The website [burze.dzis.net](https://burze.dzis.net/?page=home) is created for u
 
 
 ```
+# Remote client
+
+Represents the API interface
+
+[BurzeDzisNetInterface](https://github.com/krzysiekpiasecki/BurzeDzisNet/blob/master/src/Component/Remote/BurzeDzisNet/BurzeDzisNet.php)
 
 # Local entities
 
