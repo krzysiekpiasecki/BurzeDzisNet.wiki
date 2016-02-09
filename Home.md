@@ -7,7 +7,6 @@ The website [burze.dzis.net](https://burze.dzis.net/?page=home) is created for u
 ###Important
 __Access to the API, only for people who have an account and after notification of the desire to build the application. In order to give the individual free access key.__
 
-[Documentation](https://github.com/krzysiekpiasecki/BurzeDzisNet/wiki)
 | [Packagist.org](https://packagist.org/packages/krzysiekpiasecki/burzedzisnet)
 | [Travis-ci.org](https://travis-ci.org/krzysiekpiasecki/BurzeDzisNet)
 | [Scrutinizer-ci.com](https://scrutinizer-ci.com/g/krzysiekpiasecki/BurzeDzisNet)
