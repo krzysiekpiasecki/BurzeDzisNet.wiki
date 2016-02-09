@@ -46,6 +46,7 @@ Represents the coordinates for the specified locality. According to the list of 
 [PointInterface](https://github.com/krzysiekpiasecki/BurzeDzisNet/blob/master/src/Component/Remote/BurzeDzisNet/PointInterface.php)
 
 ### Storm
+Represents the result of checking if a given point with a specified radius of monitoring registered lightnings. 
 
 [StormInterface](https://github.com/krzysiekpiasecki/BurzeDzisNet/blob/master/src/Component/Remote/BurzeDzisNet/StormInterface.php)
 
