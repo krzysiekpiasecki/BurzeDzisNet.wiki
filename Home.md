@@ -28,15 +28,15 @@ __[Access to the API, only for people who have an account and after notification
 
         $point = $burzeDzisNet->locate('Wien');
         $storm = $burzeDzisNet->getStorm($point, 100);
-        $wheaterAlert = $burzeDzisNet->getWeatherAlert($point);
+        $alerts = $burzeDzisNet->getWeatherAlert($point);
 
 
-        $frost = $wheaterAlert->getAlert('frost');
-        $heat = $wheaterAlert->getAlert('heat');
-        $wind = $wheaterAlert->getAlert('wind');
-        $storm = $wheaterAlert->getAlert('storm');
-        $tornado = $wheaterAlert->getAlert('tornado');
-        $precipitation = $wheaterAlert->getAlert('precipitation');
+        $frost = $alerts->getAlert('frost');
+        $heat = $alerts->getAlert('heat');
+        $wind = $alerts->getAlert('wind');
+        $storm = $alerts->getAlert('storm');
+        $tornado = $alerts->getAlert('tornado');
+        $precipitation = $alerts->getAlert('precipitation');
 
 
     }
