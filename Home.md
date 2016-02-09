@@ -39,6 +39,7 @@ The website [burze.dzis.net](https://burze.dzis.net/?page=home) is created for u
 
 [StormInterface](https://github.com/krzysiekpiasecki/BurzeDzisNet/blob/master/src/Component/Remote/BurzeDzisNet/StormInterface.php)
 
+### [WheaterAlertInterface](https://github.com/krzysiekpiasecki/BurzeDzisNet/blob/master/src/Component/Remote/BurzeDzisNet/WeatherAlertInterface.php)
 
 ### Alert
 
