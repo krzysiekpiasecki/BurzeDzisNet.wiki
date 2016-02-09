@@ -11,21 +11,27 @@ The website [burze.dzis.net](https://burze.dzis.net/?page=home) is created for u
 
 
 # Use case
+
 ```php
 
     namespace Component\Remote\BurzeDzisNet
     {
-
         $burzeDzisNet = new BurzeDzisNet(
-            new Endpoint(API_KEY)
+            new Endpoint('4d36bcb5c4f892dbc042f3e1b0972d4ce686b479')
         );
 
         $point = $burzeDzisNet->locate('Wien');
         $storm = $burzeDzisNet->getStorm($point, 100);
-        $alert = $burzeDzisNet->getWeatherAlert($point);
+        $wheaterAlert = $burzeDzisNet->getWeatherAlert($point);
 
-     }
+        $frost = $wheaterAlert->getAlert('frost');
+        $heat = $wheaterAlert->getAlert('heat');
+        $wind = $wheaterAlert->getAlert('wind');
+        $storm = $wheaterAlert->getAlert('storm');
+        $tornado = $wheaterAlert->getAlert('tornado');
+        $precipitation = $wheaterAlert->getAlert('precipitation');
 
+}
 
 ```
 
