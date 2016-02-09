@@ -20,13 +20,16 @@ __[Access to the API, only for people who have an account and after notification
     namespace Component\Remote\BurzeDzisNet
     {
 
+
         $burzeDzisNet = new BurzeDzisNet(
             new Endpoint(API_KEY)
         );
 
+
         $point = $burzeDzisNet->locate('Wien');
         $storm = $burzeDzisNet->getStorm($point, 100);
         $wheaterAlert = $burzeDzisNet->getWeatherAlert($point);
+
 
         $frost = $wheaterAlert->getAlert('frost');
         $heat = $wheaterAlert->getAlert('heat');
