@@ -29,8 +29,17 @@ The website [burze.dzis.net](https://burze.dzis.net/?page=home) is created for u
 
 ```
 
+# Local entities
+
+### Point
+
 [PointInterface](https://github.com/krzysiekpiasecki/BurzeDzisNet/blob/master/src/Component/Remote/BurzeDzisNet/PointInterface.php)
 
+### Storm
+
 [StormInterface](https://github.com/krzysiekpiasecki/BurzeDzisNet/blob/master/src/Component/Remote/BurzeDzisNet/StormInterface.php)
+
+
+### Alert
 
 [AlertInterface](https://github.com/krzysiekpiasecki/BurzeDzisNet/blob/master/src/Component/Remote/BurzeDzisNet/AlertInterface.php)
