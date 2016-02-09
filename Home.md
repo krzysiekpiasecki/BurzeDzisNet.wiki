@@ -38,6 +38,7 @@ __[Access to the API, only for people who have an account and after notification
         $tornado = $wheaterAlert->getAlert('tornado');
         $precipitation = $wheaterAlert->getAlert('precipitation');
 
+
     }
 
 
