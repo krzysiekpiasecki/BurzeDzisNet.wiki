@@ -20,11 +20,18 @@ The website [burze.dzis.net](https://burze.dzis.net/?page=home) is created for u
             new Endpoint(API_KEY)
         );
 
-        $vienna = $burzeDzisNet->locate('Wien');
-        $storm = $burzeDzisNet->getStorm($vienna, 100);
-        $alert = $burzeDzisNet->getWeatherAlert($vienna);
+        $point = $burzeDzisNet->locate('Wien');
+        $storm = $burzeDzisNet->getStorm($point, 100);
+        $alert = $burzeDzisNet->getWeatherAlert($point);
 
      }
 
 
 ```
+
+[PointInterface](https://github.com/krzysiekpiasecki/BurzeDzisNet/blob/master/src/Component/Remote/BurzeDzisNet/PointInterface)
+
+[StormInterface](https://github.com/krzysiekpiasecki/BurzeDzisNet/blob/master/src/Component/Remote/BurzeDzisNet/StormInterface)
+
+[AlertInterface](https://github.com/krzysiekpiasecki/BurzeDzisNet/blob/master/src/Component/Remote/BurzeDzisNet/AlertInterface.php)
+
